@@ -136,7 +136,7 @@ signal-cli --username +436XXYYYZZZZ socket
 
 Sending command with e.g. `socat`
 ```
-echo "{command:'receive_messages'}" | socat -T 10 TCP:localhost:6789
+echo "{command:'receive_messages'}" | socat -t 2 TCP:localhost:6789
 ```
 
 
